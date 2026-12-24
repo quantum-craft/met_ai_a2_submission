@@ -1,0 +1,34 @@
+{
+  "note": "one stop; total = setup + beta * driving + gamma * weighted walking; cells are [row, col]",
+  "X": [
+    0,
+    1
+  ],
+  "Y": [
+    1,
+    1
+  ],
+  "driving_raw": {
+    "X": 4.0,
+    "Y": 8.0
+  },
+  "setup": {
+    "X": 1.0,
+    "Y": 3.0
+  },
+  "walking": {
+    "X": 12.0,
+    "Y": 3.0
+  },
+  "total": {
+    "beta=1": {
+      "X": 17.0,
+      "Y": 14.0
+    },
+    "beta=3": {
+      "X": 25.0,
+      "Y": 30.0
+    }
+  },
+  "tie_at_beta": 1.75
+}

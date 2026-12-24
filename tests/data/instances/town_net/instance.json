@@ -1,0 +1,83 @@
+{
+  "version": 2,
+  "kind": "network",
+  "arrays": {
+    "bus_node_xyz": "bus_node_xyz.npy",
+    "arc_tail": "arc_tail.npy",
+    "arc_head": "arc_head.npy",
+    "arc_cost": "arc_cost.npy",
+    "arc_length_m": "arc_length_m.npy",
+    "arc_time_s": "arc_time_s.npy",
+    "turn_ptr": "turn_ptr.npy",
+    "turn_arc": "turn_arc.npy",
+    "turn_cost": "turn_cost.npy",
+    "site_arc": "site_arc.npy",
+    "site_cost": "site_cost.npy",
+    "site_walk_node": "site_walk_node.npy",
+    "site_xyz": "site_xyz.npy",
+    "walk_node_xyz": "walk_node_xyz.npy",
+    "walk_tail": "walk_tail.npy",
+    "walk_head": "walk_head.npy",
+    "walk_cost": "walk_cost.npy",
+    "pax_walk_node": "pax_walk_node.npy",
+    "pax_weight": "pax_weight.npy",
+    "pax_access_cost": "pax_access_cost.npy",
+    "pax_xyz": "pax_xyz.npy"
+  },
+  "start_node": 622,
+  "end_node": 623,
+  "walk_end_node": 1838,
+  "K": 3,
+  "k_mode": "exact",
+  "weights": {
+    "beta_bus": 20.0,
+    "gamma_walk": 1.0
+  },
+  "options": {
+    "walk_metric": "network",
+    "euclid_cost_per_metre": 0.72,
+    "walk_limit": null,
+    "walk_to_B_allowed": true,
+    "end_is_absorbing": true,
+    "trips_per_period": 1,
+    "fixed_point_scale": null,
+    "board_at_A": false
+  },
+  "source": {
+    "world": {
+      "seed": 4,
+      "size_m": 1200.0,
+      "res_m": 5.0,
+      "block_m": 100.0,
+      "relief_m": 90.0,
+      "n_centres": 3,
+      "river": true,
+      "rail": true
+    },
+    "abstraction": {
+      "seed": 1,
+      "stride": 1,
+      "n_passengers": 40,
+      "n_origins": 12,
+      "K": 3,
+      "beta_bus": 20.0,
+      "gamma_walk": 1.0,
+      "drive_metric": "time",
+      "min_width_two_way": 9.0,
+      "min_width_one_way": 5.5,
+      "max_bus_grade": 0.12,
+      "max_stop_grade": 0.06,
+      "junction_clearance_m": 25.0,
+      "stops_on_endpoints": true,
+      "setup_base": 600.0,
+      "start_xy": null,
+      "end_xy": null,
+      "k_mode": "exact"
+    },
+    "units": {
+      "drive_cost": "seconds",
+      "walk_cost": "seconds",
+      "coordinates": "metres (x east, y north, z up)"
+    }
+  }
+}

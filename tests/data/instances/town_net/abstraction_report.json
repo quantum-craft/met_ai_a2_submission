@@ -1,0 +1,60 @@
+{
+  "kept": {
+    "bus_streets_km": 2.843783088636962,
+    "bus_streets_on_some_route_km": 1.237065423600274,
+    "closed_to_bus_km": {
+      "too_narrow": 0.09895865685484487,
+      "too_steep": 0.5720549588070479,
+      "alleys_and_footpaths": 3.3996676700287263
+    },
+    "bus_arcs": 1162,
+    "turns_allowed": 1174,
+    "turns_banned": {
+      "u_turn": 56,
+      "too_sharp": 0,
+      "sharp_for_a_bus": 0,
+      "no_left_turn": 0
+    },
+    "stop_sites": 621,
+    "stop_sites_legal": 121,
+    "stop_sites_rejected": {
+      "bridge_tunnel_crossing": 120,
+      "near_junction": 245,
+      "steep": 176,
+      "no_interior_point": 0
+    },
+    "walking_nodes": 1840,
+    "walking_arcs": 4042,
+    "passengers": 40,
+    "passenger_positions": 11
+  },
+  "simplified": {
+    "sample_spacing_m": 4.7175848868155645,
+    "max_snap_error_m": 3.9061913543866567,
+    "max_snap_error_walk_s": 2.810209607472415,
+    "street_length_over_straight_chords": 1.0122757969087772,
+    "direct_drive_cost": {
+      "with_turn_rules": 124.68097237840186,
+      "ignoring_turn_rules": 93.6809723784018,
+      "underestimate_percent": 24.863457036504556
+    },
+    "walking_network_vs_straight_line": {
+      "to_nearest_site_ratio_mean": 2.1873166184252524,
+      "to_nearest_site_ratio_max": 3.638547447191672,
+      "to_terminal_ratio_mean": 2.2921930032767612,
+      "to_terminal_ratio_max": 6.826214700321566,
+      "passengers_whose_nearest_site_differs": 29,
+      "extra_cost_if_sent_to_straight_line_nearest_percent_mean": 54.27274894800761,
+      "unreachable_on_foot_but_close_in_a_straight_line": 0
+    }
+  },
+  "feasibility": {
+    "arcs": 1162,
+    "useful_arcs": 302,
+    "sites": 621,
+    "passengers": 40,
+    "legal_sites": 121,
+    "max_sites_on_one_route": 112,
+    "stranded_passengers": 0
+  }
+}

@@ -1,0 +1,43 @@
+{
+  "version": 1,
+  "grid": {
+    "rows": 2,
+    "cols": 3,
+    "cell_size": 1.0,
+    "connectivity": 8
+  },
+  "layers": {
+    "drive_cost": "drive_cost.npy",
+    "stop_cost": "stop_cost.npy",
+    "bus_forbidden": "bus_forbidden.npy",
+    "stop_forbidden": "stop_forbidden.npy",
+    "walk_forbidden": null,
+    "walk_cost": null,
+    "drive_exit_mask": null
+  },
+  "A": [
+    0,
+    0
+  ],
+  "B": [
+    0,
+    2
+  ],
+  "passengers": "passengers.npy",
+  "K": 1,
+  "k_mode": "exact",
+  "weights": {
+    "beta_bus": 1.0,
+    "gamma_walk": 3.0
+  },
+  "options": {
+    "walk_metric": "euclidean",
+    "walk_limit": null,
+    "walk_to_B_allowed": false,
+    "A_is_stop": false,
+    "stops_on_endpoints": true,
+    "end_is_absorbing": true,
+    "trips_per_period": 1,
+    "fixed_point_scale": null
+  }
+}

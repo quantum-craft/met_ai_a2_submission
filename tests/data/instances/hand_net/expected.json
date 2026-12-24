@@ -1,0 +1,36 @@
+{
+  "note": "street A-X-B (two-way) and a one-way loop X-Y-Z-X. Sites: s0 on A->X, s1 on X->A (the other side of the same street: no route can serve it, because the bus cannot turn round at A), s2 on Y->Z. total = setup + beta * (arcs + turns) + gamma * sum of weight * walking",
+  "legal_sites": [
+    0,
+    2
+  ],
+  "max_sites_on_one_route": 2,
+  "drive": {
+    "s0": 20.0,
+    "s2": 51.0,
+    "s0+s2": 51.0
+  },
+  "walk": {
+    "p0": {
+      "s0": 55.0,
+      "s2": 155.0,
+      "B": 255.0
+    },
+    "p1_p2": {
+      "s0": 105.0,
+      "s2": 15.0,
+      "B": 305.0
+    }
+  },
+  "total": {
+    "beta=2": {
+      "s0": 600.0,
+      "s2": 492.0,
+      "s0+s2": 322.0
+    },
+    "beta=10": {
+      "s0": 760.0,
+      "s2": 900.0
+    }
+  }
+}
