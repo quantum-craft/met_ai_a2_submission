@@ -1,0 +1,100 @@
+{
+  "version": 2,
+  "kind": "network",
+  "arrays": {
+    "bus_node_xyz": "bus_node_xyz.npy",
+    "arc_tail": "arc_tail.npy",
+    "arc_head": "arc_head.npy",
+    "arc_cost": "arc_cost.npy",
+    "arc_length_m": "arc_length_m.npy",
+    "arc_time_s": "arc_time_s.npy",
+    "turn_ptr": "turn_ptr.npy",
+    "turn_arc": "turn_arc.npy",
+    "turn_cost": "turn_cost.npy",
+    "site_arc": "site_arc.npy",
+    "site_cost": "site_cost.npy",
+    "site_walk_node": "site_walk_node.npy",
+    "site_xyz": "site_xyz.npy",
+    "walk_node_xyz": "walk_node_xyz.npy",
+    "walk_tail": "walk_tail.npy",
+    "walk_head": "walk_head.npy",
+    "walk_cost": "walk_cost.npy",
+    "pax_walk_node": "pax_walk_node.npy",
+    "pax_weight": "pax_weight.npy",
+    "pax_access_cost": "pax_access_cost.npy",
+    "pax_xyz": "pax_xyz.npy"
+  },
+  "start_node": 30620,
+  "end_node": 30621,
+  "walk_end_node": 48962,
+  "K": 8,
+  "k_mode": "at_most",
+  "weights": {
+    "beta_bus": 2.4,
+    "gamma_walk": 1.0
+  },
+  "options": {
+    "walk_metric": "network",
+    "euclid_cost_per_metre": 0.72,
+    "walk_limit": null,
+    "walk_to_B_allowed": false,
+    "end_is_absorbing": true,
+    "trips_per_period": 1,
+    "fixed_point_scale": null,
+    "board_at_A": true
+  },
+  "source": {
+    "world": {
+      "seed": 201,
+      "size_m": 5000.0,
+      "res_m": 5.0,
+      "block_m": 100.0,
+      "relief_m": 90.0,
+      "n_centres": 3,
+      "river": true,
+      "rail": true
+    },
+    "abstraction": {
+      "seed": 1,
+      "stride": 1,
+      "n_passengers": 100,
+      "n_origins": 35,
+      "K": 8,
+      "beta_bus": 2.4,
+      "gamma_walk": 1.0,
+      "drive_metric": "length",
+      "min_width_two_way": 9.0,
+      "min_width_one_way": 5.5,
+      "max_bus_grade": 0.12,
+      "max_stop_grade": 0.06,
+      "junction_clearance_m": 25.0,
+      "stops_on_endpoints": false,
+      "setup_base": 600.0,
+      "start_xy": [
+        4567.364708764339,
+        2711.4169705311333
+      ],
+      "end_xy": [
+        120.89073484056829,
+        2868.447410177499
+      ],
+      "k_mode": "at_most"
+    },
+    "units": {
+      "drive_cost": "metres",
+      "walk_cost": "seconds",
+      "coordinates": "metres (x east, y north, z up)"
+    },
+    "planning": {
+      "fixed": 600.0,
+      "slope_factor": 5.0,
+      "closed_arcs": [],
+      "boarding_node": 48962,
+      "closed_km": {
+        "too_narrow": 39.29285567009532,
+        "too_steep": 0.15514933627329097,
+        "alleys_and_footpaths": 15.9240791305981
+      }
+    }
+  }
+}
