@@ -1,9 +1,8 @@
 """busopt: bus route and stop planning. Python layer (reference implementation, data, checks, plots)."""
 import os as _os
 
-# One thread for the linear-algebra library. The solver gains nothing from more (its products are small), and
-# long runs crashed with an access violation while the library's thread pool was in use.
-# Set the variable yourself before importing to choose otherwise.
+# Default to one OpenBLAS thread for small matrix operations.
+# Preserve any thread count already chosen by the caller.
 _os.environ.setdefault("OPENBLAS_NUM_THREADS", "1")
 
 from .check import CheckResult, check_feasibility, check_instance, check_instance_dir
